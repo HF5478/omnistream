@@ -306,4 +306,4 @@ uv run ruff check .
 |---|---|
 | **HF5478 (Hocine)** | Sources, ingestion pipeline, storage, routing, API |
 | **Mohammed Elmejrab** | Retrieval, agents, evaluation |
-| **Omar** | Graph |
+| **Omar Bourkab** | Graph |
